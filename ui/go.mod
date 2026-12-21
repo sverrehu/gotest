@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	fyne.io/fyne/v2 v2.8.5
-	github.com/gogpu/gg v0.52.12
+	github.com/gogpu/gg v0.52.14
 	github.com/gogpu/gogpu v0.56.4
 )
 
@@ -23,12 +23,12 @@ require (
 	github.com/go-text/render v0.2.1 // indirect
 	github.com/go-text/typesetting v0.3.5 // indirect
 	github.com/go-webgpu/goffi v0.6.10 // indirect
-	github.com/go-webgpu/webgpu v0.6.2 // indirect
+	github.com/go-webgpu/webgpu v0.6.3 // indirect
 	github.com/godbus/dbus/v5 v5.2.4 // indirect
 	github.com/gogpu/gpucontext v0.32.3 // indirect
 	github.com/gogpu/gputypes v0.9.3 // indirect
-	github.com/gogpu/naga v0.22.10 // indirect
-	github.com/gogpu/wgpu v0.35.12 // indirect
+	github.com/gogpu/naga v0.22.11 // indirect
+	github.com/gogpu/wgpu v0.35.14 // indirect
 	github.com/hack-pad/go-indexeddb v0.3.2 // indirect
 	github.com/hack-pad/safejs v0.1.1 // indirect
 	github.com/jeandeaual/go-locale v0.0.0-20250612000132-0ef82f21eade // indirect
